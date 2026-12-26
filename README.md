@@ -1,0 +1,2 @@
+# HardcoreMechaRevelationOffline
+Repo de HMR
